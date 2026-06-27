@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GitHub Account Finder · Pro</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🐙</text></svg>">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="finder-card">
+    <!-- header -->
+    <div class="header">
+      <h1>
+        <i class="fa-brands fa-github"></i> Account Finder
+      </h1>
+      <span class="label"><i class="fa-regular fa-circle-check"></i> GitHub API</span>
+    </div>
+
+    <!-- search -->
+     <!-- <form> -->
+       <div class="search-section">
+         <div class="search">
+           <i class="fa-solid fa-magnifying-glass search-icon"></i>
+           <input type="text" id="usernameInput" placeholder="Enter GitHub username…" value="google"/>
+           <button id="searchBtn"><i class="fa-brands fa-github"></i> Search</button>
+          </div>
+        </div>
+      <!-- </form> -->
+
+    <!-- profile info -->
+    <div class="profile-container" id="profileContainer">
+      <!-- avatar + status -->
+      <div class="avatar-wrapper">
+        <img id="avatarImg" src="" alt="No img" />
+        <span class="status-badge" id="statusBadge"><i class="fa-regular fa-circle"></i> Active</span>
+      </div>
+
+      <!-- info panel -->
+      <div class="info-panel">
+        <div class="name">
+          <span id="displayName"></span>
+          <span class="username" id="displayUsername"></span>
+        </div>
+        <div class="bio" id="displayBio"></div>
+
+        <!-- stats -->
+        <div class="stats-grid">
+          <div class="stat-item">
+            <span class="stat-label"><i class="fa-regular fa-user"></i> Followers</span>
+            <span class="stat-value" id="followersVal">102k</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-label"><i class="fa-regular fa-user-plus"></i> Following</span>
+            <span class="stat-value" id="followingVal">42</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-label"><i class="fa-regular fa-bookmark"></i> Repos</span>
+            <span class="stat-value" id="reposVal">28</span>
+          </div>
+        </div>
+
+        <!-- extra meta -->
+        <div class="meta-data">
+          <div class="meta-item">
+            <i class="fa-regular fa-envelope"></i>
+            <span id="emailDisplay" class="gmail">torvalds@linux.org</span>
+          </div>
+          <div class="meta-item">
+            <i class="fa-regular fa-building"></i>
+            <span id="companyDisplay"></span>
+          </div>
+          <div class="meta-item repo-link">
+            <i class="fa-regular fa-folder-open"></i> 
+            <span id="repoCountLabel">28 public</span>
+          </div>
+        </div>
+
+        <!-- placeholder note (static but dynamic via js) -->
+        <div style="margin-top: 1.2rem; font-size: 0.75rem; color: #484f58; display: flex; gap: 1rem; flex-wrap: wrap;">
+          <span><i class="fa-regular fa-clock"></i> 
+            <span id="joinedDate">Joined Jan 2005</span>
+        </span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
